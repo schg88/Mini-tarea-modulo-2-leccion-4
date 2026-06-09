@@ -1,0 +1,53 @@
+/* --- ESTILOS BASE (MÓVIL) --- */
+body {
+    background-color: lightblue; /* Mantenemos el estilo de la tarea anterior */
+    margin: 0;
+    padding: 0;
+}
+
+h1, h2, h3, h4 {
+    color: red; /* Mantenemos el estilo de la tarea anterior */
+}
+
+/* Flexbox en el Header (Cabecera) */
+header {
+    display: flex;
+    justify-content: center; 
+    text-align: center;
+}
+
+/* Configuración de la imagen */
+img {
+    max-width: 400px; /* Tamaño máximo pedido anteriormente */
+    width: 100%;     /* Pero se adapta al ancho del móvil */
+    height: auto;
+    border: 2px solid #000;
+}
+
+/* --- DISEÑO CON GRID (Móvil: Una columna) --- */
+.grid-layout {
+    display: grid;
+    grid-template-columns: 1fr; /* Una sola columna en móvil */
+    gap: 20px;
+}
+
+/* --- MEDIA QUERIES (Ajustes para pantallas grandes) --- */
+
+/* Tablet (desde 768px) */
+@media (min-width: 768px) {
+    body {
+        background-color: #e0f7fa; /* Cambiamos levemente el tono para notar el cambio */
+    }
+}
+
+/* Escritorio (desde 992px) */
+@media (min-width: 992px) {
+    .grid-layout {
+        grid-template-columns: 3fr 1fr; /* 2 Columnas: Artículo grande y Aside pequeño */
+    }
+    
+    header {
+        justify-content: flex-start; /* Alineamos a la izquierda en PC */
+        padding-left: 10%;
+    }
+}
